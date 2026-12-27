@@ -1,0 +1,177 @@
+# UptimeIndex (by DigitalShelf Labs)
+
+> Independent, 100% live-verified directory of uptime monitoring and hosted status-page software.
+> Last verified: 2026-12-26
+> Canonical URL: https://digitalshelflabs.github.io/uptimeindex/
+
+## Key Sections
+- [Directory & Interactive TCO Calculator](https://digitalshelflabs.github.io/uptimeindex/)
+- [Live Status-Page JSON Index](https://digitalshelflabs.github.io/uptimeindex/status/)
+- [Alternatives Index](https://digitalshelflabs.github.io/uptimeindex/alternatives/)
+- [Head-to-Head Comparisons](https://digitalshelflabs.github.io/uptimeindex/vs/)
+- [2027 Buyer Guides](https://digitalshelflabs.github.io/uptimeindex/best/)
+
+## Buyer Guides
+- [Best Status Page Software (2027)](https://digitalshelflabs.github.io/uptimeindex/best/status-page-software/)
+- [Best Uptime Monitoring Tools (2027)](https://digitalshelflabs.github.io/uptimeindex/best/uptime-monitoring-tools/)
+- [Best Free Uptime Monitors (2027)](https://digitalshelflabs.github.io/uptimeindex/best/free-uptime-monitors/)
+- [Best Atlassian Statuspage Alternatives (2027)](https://digitalshelflabs.github.io/uptimeindex/best/atlassian-statuspage-alternatives/)
+- [Best Pingdom Alternatives (2027)](https://digitalshelflabs.github.io/uptimeindex/best/pingdom-alternatives/)
+
+## Verified Vendors (12)
+- [Instatus](https://digitalshelflabs.github.io/uptimeindex/tools/instatus/): starts at $15/mo annual (USD), fastest check 30s, free tier: yes.
+- [Better Stack](https://digitalshelflabs.github.io/uptimeindex/tools/better-stack/): starts at $29/mo annual (USD), fastest check 30s, free tier: yes.
+- [UptimeRobot](https://digitalshelflabs.github.io/uptimeindex/tools/uptimerobot/): starts at $12/mo annual (USD), fastest check 15s, free tier: yes.
+- [Oh Dear](https://digitalshelflabs.github.io/uptimeindex/tools/oh-dear/): starts at €41/mo annual (EUR), fastest check 1 min, free tier: no.
+- [Atlassian Statuspage](https://digitalshelflabs.github.io/uptimeindex/tools/atlassian-statuspage/): starts at $29/mo annual (USD), fastest check N/A (status page only), free tier: yes.
+- [Cronitor](https://digitalshelflabs.github.io/uptimeindex/tools/cronitor/): starts at $2/mo annual (USD), fastest check 30s, free tier: yes.
+- [Checkly](https://digitalshelflabs.github.io/uptimeindex/tools/checkly/): starts at $24/mo annual (USD), fastest check 30s, free tier: yes.
+- [Hyperping](https://digitalshelflabs.github.io/uptimeindex/tools/hyperping/): starts at $24/mo annual (USD), fastest check 20s, free tier: yes.
+- [Pulsetic](https://digitalshelflabs.github.io/uptimeindex/tools/pulsetic/): starts at $7.50/mo annual (USD), fastest check 30s, free tier: yes.
+- [StatusPal](https://digitalshelflabs.github.io/uptimeindex/tools/statuspal/): starts at $46/mo annual (USD), fastest check N/A (status page only), free tier: no.
+- [HetrixTools](https://digitalshelflabs.github.io/uptimeindex/tools/hetrixtools/): starts at $8.33/mo annual (USD), fastest check 1 min, free tier: yes.
+- [Pingdom](https://digitalshelflabs.github.io/uptimeindex/tools/pingdom/): starts at $16.50/mo annual (USD), fastest check 1 min, free tier: no.
+
+
+---
+
+## Full Verified Dataset
+
+### Instatus (https://digitalshelflabs.github.io/uptimeindex/tools/instatus/)
+- Category: Status Pages & Uptime Monitoring
+- Pricing Source: https://instatus.com/pricing (verified 2026-12-26)
+- Free Tier: 15 monitors (2-min checks), 1+ status page, 200 subscribers, 5 team members, email alerts.
+- Fastest Check: 30s
+- Live Status JSON: UP (Public summary.json exposes active incidents only (0 active); historical 90-day incident archive is not exposed via public JSON.)
+- Plans:
+  - Starter: $0/mo annual / $0/mo monthly | 15 monitors | 2 min | 5 seats | 200 subscribers
+  - Pro: $15/mo annual / $20/mo monthly | 50 monitors | 30s | 50 seats | 5,000 subscribers
+  - Business: $225/mo annual / $300/mo monthly | 1000 monitors | 30s | Unlimited seats | 25,000 subscribers
+
+### Better Stack (https://digitalshelflabs.github.io/uptimeindex/tools/better-stack/)
+- Category: Uptime, Incident Management & Status Pages
+- Pricing Source: https://betterstack.com/pricing (verified 2026-12-26)
+- Free Tier: 10 monitors & heartbeats, 1 status page, Slack & email alerts, plus free observability tier.
+- Fastest Check: 30s
+- Live Status JSON: OPERATIONAL (2 published status report(s) in the last 90 days via status.betterstack.com/index.json)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 10 monitors | 3 min | 1 seats | 1,000 subscribers
+  - Responder (1 seat + base): $29/mo annual / $34/mo monthly | 10 monitors | 30s | 1 seats | 1,000 subscribers
+  - Responder + 50 Monitors Pack: $50/mo annual / $59/mo monthly | 60 monitors | 30s | 1 seats | 1,000 subscribers
+
+### UptimeRobot (https://digitalshelflabs.github.io/uptimeindex/tools/uptimerobot/)
+- Category: Uptime Monitoring & Status Pages
+- Pricing Source: https://uptimerobot.com/pricing/ (verified 2026-12-26)
+- Free Tier: 50 monitors at 5-minute intervals, HTTP/port/ping/keyword/SSL/DNS checks, basic status pages.
+- Fastest Check: 15s
+- Live Status JSON: OPERATIONAL (Public monitor JSON reports 8 core monitors with 99.985% mean 90-day uptime (down now: 0).)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 50 monitors | 5 min | 1 seats | None / N/A subscribers
+  - Solo: $12/mo annual / $13/mo monthly | 10 monitors | 1 min | 1 seats | 1,000 subscribers
+  - Team: $39/mo annual / $46/mo monthly | 100 monitors | 30s | 3 seats | 5,000 subscribers
+  - Scale: $79/mo annual / $98/mo monthly | 200 monitors | 15s | 5 seats | 10,000 subscribers
+
+### Oh Dear (https://digitalshelflabs.github.io/uptimeindex/tools/oh-dear/)
+- Category: All-in-One Website Health & Uptime Monitoring
+- Pricing Source: https://ohdear.app/pricing (verified 2026-12-26)
+- Free Tier: No permanent free plan; 10-day free trial with no credit card required.
+- Fastest Check: 1 min
+- Live Status JSON: UP (0 published status update(s) in the last 90 days via status.ohdear.app/json)
+- Plans:
+  - Freelance: €41/mo annual / €49/mo monthly | 10 monitors | 1 min | Unlimited seats | 5,000 subscribers
+  - Studio: €83/mo annual / €99/mo monthly | 25 monitors | 1 min | Unlimited seats | 10,000 subscribers
+  - Agency: €124/mo annual / €149/mo monthly | 50 monitors | 1 min | Unlimited seats | 25,000 subscribers
+
+### Atlassian Statuspage (https://digitalshelflabs.github.io/uptimeindex/tools/atlassian-statuspage/)
+- Category: Dedicated Status Page Software
+- Pricing Source: https://www.atlassian.com/software/statuspage/pricing (verified 2026-12-26)
+- Free Tier: 100 subscribers, 25 components, 2 team members, 2 metrics, email/Slack/Teams notifications, REST API.
+- Fastest Check: N/A (status page only)
+- Live Status JSON: All Systems Operational (1 published incident(s) in the last 90 days via metastatuspage.com/api/v2/incidents.json)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 0 monitors | N/A (status page only) | 2 seats | 100 subscribers
+  - Hobby: $29/mo annual / $29/mo monthly | 0 monitors | N/A (status page only) | 5 seats | 250 subscribers
+  - Startup: $99/mo annual / $99/mo monthly | 0 monitors | N/A (status page only) | 10 seats | 1,000 subscribers
+  - Business: $399/mo annual / $399/mo monthly | 0 monitors | N/A (status page only) | 25 seats | 5,000 subscribers
+  - Enterprise: $1499/mo annual / $1499/mo monthly | 0 monitors | N/A (status page only) | 50 seats | 25,000 subscribers
+
+### Cronitor (https://digitalshelflabs.github.io/uptimeindex/tools/cronitor/)
+- Category: Cron, Heartbeat & Uptime Monitoring
+- Pricing Source: https://cronitor.io/pricing (verified 2026-12-26)
+- Free Tier: Hacker plan: 5 monitors (5-min frequency), 1 user, basic status page (50 subscribers), email & Slack alerts.
+- Fastest Check: 30s
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Hacker: $0/mo annual / $0/mo monthly | 5 monitors | 5 min | 1 seats | 50 subscribers
+  - Business (10 monitors): $20/mo annual / $20/mo monthly | 10 monitors | 30s | Unlimited seats | 500 subscribers
+  - Business (50 monitors): $100/mo annual / $100/mo monthly | 50 monitors | 30s | Unlimited seats | 500 subscribers
+
+### Checkly (https://digitalshelflabs.github.io/uptimeindex/tools/checkly/)
+- Category: Synthetic & API Monitoring
+- Pricing Source: https://www.checklyhq.com/pricing/ (verified 2026-12-26)
+- Free Tier: Hobby plan: 10 uptime monitors (2-min frequency), 1,000 browser checks, 10,000 API checks, 1 status page.
+- Fastest Check: 30s
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Hobby: $0/mo annual / $0/mo monthly | 10 monitors | 2 min | 1 seats | 100 subscribers
+  - Starter: $24/mo annual / $29/mo monthly | 50 monitors | 1 min | 5 seats | 500 subscribers
+  - Team: $64/mo annual / $80/mo monthly | 75 monitors | 30s | 15 seats | 2,500 subscribers
+
+### Hyperping (https://digitalshelflabs.github.io/uptimeindex/tools/hyperping/)
+- Category: Uptime Monitoring, On-Call & Status Pages
+- Pricing Source: https://hyperping.com/pricing (verified 2026-12-26)
+- Free Tier: 20 monitors (5-min checks), 1 server agent, 1 basic status page, 1 seat.
+- Fastest Check: 20s
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 20 monitors | 5 min | 1 seats | None / N/A subscribers
+  - Essentials: $24/mo annual / $29/mo monthly | 50 monitors | 1 min | 3 seats | 100 subscribers
+  - Pro: $74/mo annual / $89/mo monthly | 250 monitors | 30s | 10 seats | 1,000 subscribers
+  - Business: $249/mo annual / $299/mo monthly | 1000 monitors | 20s | 20 seats | Unlimited subscribers
+
+### Pulsetic (https://digitalshelflabs.github.io/uptimeindex/tools/pulsetic/)
+- Category: Uptime Monitoring, RUM & Status Pages
+- Pricing Source: https://pulsetic.com/pricing/ (verified 2026-12-26)
+- Free Tier: 10 monitors (5-min interval), 3 regions, 3 status pages, 1,000 RUM page views/mo.
+- Fastest Check: 30s
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 10 monitors | 5 min | 1 seats | None / N/A subscribers
+  - Solo: $7.50/mo annual / $9/mo monthly | 10 monitors | 1 min | 1 seats | 1,000 subscribers
+  - Team: $15.83/mo annual / $19/mo monthly | 50 monitors | 30s | 3 seats | 5,000 subscribers
+  - Organization: $40.83/mo annual / $49/mo monthly | 300 monitors | 30s | 10 seats | 10,000 subscribers
+
+### StatusPal (https://digitalshelflabs.github.io/uptimeindex/tools/statuspal/)
+- Category: Dedicated Status Page Software
+- Pricing Source: https://www.statuspal.io/pricing (verified 2026-12-26)
+- Free Tier: No permanent free plan; 14-day free trial with no credit card required.
+- Fastest Check: N/A (status page only)
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Hobby: $46/mo annual / $46/mo monthly | 10 monitors | N/A (status page only) | 5 seats | 500 subscribers
+  - Startup: $99/mo annual / $99/mo monthly | 30 monitors | N/A (status page only) | 20 seats | 1,000 subscribers
+  - Business: $299/mo annual / $299/mo monthly | 100 monitors | N/A (status page only) | 50 seats | 4,000 subscribers
+
+### HetrixTools (https://digitalshelflabs.github.io/uptimeindex/tools/hetrixtools/)
+- Category: Uptime & Server Monitoring
+- Pricing Source: https://hetrixtools.com/pricing/uptime-monitor/ (verified 2026-12-26)
+- Free Tier: 15 uptime monitors + 15 server monitors at 1-minute intervals, 4 locations, 3 white-label domains.
+- Fastest Check: 1 min
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Free: $0/mo annual / $0/mo monthly | 15 monitors | 1 min | 1 seats | None / N/A subscribers
+  - Professional: $8.33/mo annual / $9.95/mo monthly | 30 monitors | 1 min | 2 seats | 500 subscribers
+  - Business: $16.66/mo annual / $19.95/mo monthly | 60 monitors | 1 min | 6 seats | 1,000 subscribers
+  - Enterprise: $41.66/mo annual / $49.95/mo monthly | 200 monitors | 1 min | 21 seats | 5,000 subscribers
+
+### Pingdom (https://digitalshelflabs.github.io/uptimeindex/tools/pingdom/)
+- Category: Synthetic & Real User Monitoring
+- Pricing Source: https://www.pingdom.com/pricing/ (verified 2026-12-26)
+- Free Tier: No permanent free plan; free trial includes Synthetic Monitoring and RUM.
+- Fastest Check: 1 min
+- Live Status JSON: Not publicly available via JSON API (Not publicly available via JSON API)
+- Plans:
+  - Synthetic 10: $16.50/mo annual / $18/mo monthly | 10 monitors | 1 min | Unlimited seats | None / N/A subscribers
+  - Synthetic 50: $71.50/mo annual / $78/mo monthly | 50 monitors | 1 min | Unlimited seats | None / N/A subscribers
+  - Synthetic 100: $136.42/mo annual / $149/mo monthly | 100 monitors | 1 min | Unlimited seats | None / N/A subscribers
+  - Synthetic 200: $265.17/mo annual / $290/mo monthly | 200 monitors | 1 min | Unlimited seats | None / N/A subscribers

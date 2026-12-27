@@ -1,0 +1,33 @@
+# UptimeIndex (by DigitalShelf Labs)
+
+> Independent, 100% live-verified directory of uptime monitoring and hosted status-page software.
+> Last verified: 2026-12-26
+> Canonical URL: https://digitalshelflabs.github.io/uptimeindex/
+
+## Key Sections
+- [Directory & Interactive TCO Calculator](https://digitalshelflabs.github.io/uptimeindex/)
+- [Live Status-Page JSON Index](https://digitalshelflabs.github.io/uptimeindex/status/)
+- [Alternatives Index](https://digitalshelflabs.github.io/uptimeindex/alternatives/)
+- [Head-to-Head Comparisons](https://digitalshelflabs.github.io/uptimeindex/vs/)
+- [2027 Buyer Guides](https://digitalshelflabs.github.io/uptimeindex/best/)
+
+## Buyer Guides
+- [Best Status Page Software (2027)](https://digitalshelflabs.github.io/uptimeindex/best/status-page-software/)
+- [Best Uptime Monitoring Tools (2027)](https://digitalshelflabs.github.io/uptimeindex/best/uptime-monitoring-tools/)
+- [Best Free Uptime Monitors (2027)](https://digitalshelflabs.github.io/uptimeindex/best/free-uptime-monitors/)
+- [Best Atlassian Statuspage Alternatives (2027)](https://digitalshelflabs.github.io/uptimeindex/best/atlassian-statuspage-alternatives/)
+- [Best Pingdom Alternatives (2027)](https://digitalshelflabs.github.io/uptimeindex/best/pingdom-alternatives/)
+
+## Verified Vendors (12)
+- [Instatus](https://digitalshelflabs.github.io/uptimeindex/tools/instatus/): starts at $15/mo annual (USD), fastest check 30s, free tier: yes.
+- [Better Stack](https://digitalshelflabs.github.io/uptimeindex/tools/better-stack/): starts at $29/mo annual (USD), fastest check 30s, free tier: yes.
+- [UptimeRobot](https://digitalshelflabs.github.io/uptimeindex/tools/uptimerobot/): starts at $12/mo annual (USD), fastest check 15s, free tier: yes.
+- [Oh Dear](https://digitalshelflabs.github.io/uptimeindex/tools/oh-dear/): starts at €41/mo annual (EUR), fastest check 1 min, free tier: no.
+- [Atlassian Statuspage](https://digitalshelflabs.github.io/uptimeindex/tools/atlassian-statuspage/): starts at $29/mo annual (USD), fastest check N/A (status page only), free tier: yes.
+- [Cronitor](https://digitalshelflabs.github.io/uptimeindex/tools/cronitor/): starts at $2/mo annual (USD), fastest check 30s, free tier: yes.
+- [Checkly](https://digitalshelflabs.github.io/uptimeindex/tools/checkly/): starts at $24/mo annual (USD), fastest check 30s, free tier: yes.
+- [Hyperping](https://digitalshelflabs.github.io/uptimeindex/tools/hyperping/): starts at $24/mo annual (USD), fastest check 20s, free tier: yes.
+- [Pulsetic](https://digitalshelflabs.github.io/uptimeindex/tools/pulsetic/): starts at $7.50/mo annual (USD), fastest check 30s, free tier: yes.
+- [StatusPal](https://digitalshelflabs.github.io/uptimeindex/tools/statuspal/): starts at $46/mo annual (USD), fastest check N/A (status page only), free tier: no.
+- [HetrixTools](https://digitalshelflabs.github.io/uptimeindex/tools/hetrixtools/): starts at $8.33/mo annual (USD), fastest check 1 min, free tier: yes.
+- [Pingdom](https://digitalshelflabs.github.io/uptimeindex/tools/pingdom/): starts at $16.50/mo annual (USD), fastest check 1 min, free tier: no.
